@@ -1,0 +1,120 @@
+[gd_scene format=3 uid="uid://cerxlgx1bsj0v"]
+
+[ext_resource type="Script" uid="uid://cujgbipgh7v10" path="res://Scripts/menu.gd" id="1_xhh6f"]
+[ext_resource type="Texture2D" uid="uid://dbkoh31314ip7" path="res://Images/Background_image.png" id="2_xhh6f"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ouk20"]
+texture = ExtResource("2_xhh6f")
+modulate_color = Color(0.525894, 0.52589405, 0.525894, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vsb4k"]
+bg_color = Color(0.8666667, 0.03137255, 0.1254902, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lti8b"]
+bg_color = Color(0.35383242, 0.003672623, 0.026054041, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ouk20"]
+bg_color = Color(0.35383242, 0.003672623, 0.026054041, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mae5d"]
+bg_color = Color(0.7024326, 0.016501917, 0.092340745, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4hy44"]
+bg_color = Color(0.7024326, 0.016501917, 0.092340745, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ytr4m"]
+bg_color = Color(0.7024326, 0.016501917, 0.092340745, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_l48gv"]
+bg_color = Color(0.7024326, 0.016501917, 0.092340745, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+
+[node name="Menu" type="Control" unique_id=420416197]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_xhh6f")
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=582500185]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_ouk20")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1722279882]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -276.0
+offset_top = -50.0
+offset_right = 276.0
+offset_bottom = 50.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 16
+
+[node name="Button" type="Button" parent="VBoxContainer" unique_id=1120279041]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_vsb4k")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxFlat_vsb4k")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_lti8b")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxFlat_ouk20")
+theme_override_styles/hover = SubResource("StyleBoxFlat_mae5d")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxFlat_4hy44")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_ytr4m")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxFlat_l48gv")
+text = "Start"
+
+[node name="Button2" type="Button" parent="VBoxContainer" unique_id=1783974125]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_vsb4k")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxFlat_vsb4k")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_lti8b")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxFlat_ouk20")
+theme_override_styles/hover = SubResource("StyleBoxFlat_mae5d")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxFlat_4hy44")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_ytr4m")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxFlat_l48gv")
+text = "Exit
+"
+
+[connection signal="pressed" from="VBoxContainer/Button" to="." method="play_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/Button2" to="." method="exit_buttob_pressed"]
